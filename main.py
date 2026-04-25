@@ -13,7 +13,7 @@ if not (MIN_PYTHON <= sys.version_info[:2] <= MAX_PYTHON):
     print("⚠️ You are using:", sys.version.split()[0])
 
 
-# ---------- Startup ----------
+# ---------- Startup -------------
 time.sleep(0.6)
 
 # time-based greeting
@@ -37,7 +37,7 @@ while True:
 
         command = command.strip().lower()
 
-        print("You:", command)
+        print("You:->", command)
 
 
         # ---------- STOP ----------
@@ -148,7 +148,9 @@ while True:
         # ---------- UNKNOWN ----------
         speak(get_response("unknown"))
 
-
+        if " " not in command:
+            print("I cannot do that")
+        
     except Exception as e:
 
         import traceback

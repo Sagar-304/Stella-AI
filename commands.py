@@ -8,8 +8,8 @@ from datetime import datetime
 
 # ---------- DESKTOP APPS ----------
 DESKTOP_APPS = {
-    "vs code": "code",
-    "notepad": "notepad",
+    "Vs code": "code",
+    "Notepad": "notepad",
     "chrome": "chrome",
     "spotify": "spotify",
     "telegram": "telegram",

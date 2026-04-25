@@ -12,10 +12,10 @@ CURRENT_LANG = "en"
 
 # Responses
 RESPONSES = {
-    "startup": "Stella is online and ready.",
-    "stop": "Stopping Stella. Goodbye.",
-    "hmm": "hmm?",
-    "sleep_mode": "Computer is going to sleep mode.",
+    "Startup": "Stella is online and ready.",
+    "Stop": "Stopping Stella. Goodbye.",
+    "Hmm": "hmm?",
+    "Sleep_mode": "Computer is going to sleep mode.",
     "wake_up": "I am awake and ready.",
     "shutdown": "Your computer is shutting down.",
     "restart": "Your computer is restarting.",
